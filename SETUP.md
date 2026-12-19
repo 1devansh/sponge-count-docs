@@ -61,9 +61,9 @@ Sponge Count exposes three tools through Atlassian's MCP server:
 
 | Tool | What it does |
 |---|---|
-| `log_temporary_change` | Records a change on an incident: issue key, what, how to undo it, and optionally the system and category. |
-| `list_open_sponges` | Lists the open changes on one incident, or on all incidents you can see. |
-| `mark_sponge_undone` | Marks a change undone, with evidence. |
+| `log-temporary-change` | Records a change on an incident: issue key, what, how to undo it, and optionally the system and category. |
+| `list-open-sponges` | Lists the open changes on one incident, or on all incidents you can see. |
+| `mark-sponge-undone` | Marks a change undone, with evidence. |
 
 Every tool runs as the signed-in user and respects Jira permissions. An incident you can't see looks the same as one that doesn't exist.
 
@@ -97,4 +97,4 @@ On the admin page, click **Remove demo data**. It deletes every issue labelled `
 - Comments that pass the filter go to Claude Haiku through Forge LLMs, which returns structured changes. Any item whose quote is not an exact substring of the comment is dropped. If the AI is off, over quota or returns bad output, Sponge Count falls back to keyword matching, so nothing is silently lost.
 - Data lives in Forge storage. The app's scopes are `read:jira-work`, `write:jira-work` and `storage:app`. It has no outside egress and runs entirely on Atlassian (eligible for **Runs on Atlassian**).
 - The workflow validator, MCP tools, issue panel, dashboard and daily reminder all read the same store.
-- Pure logic (keyword filter, quote check, validator decision, reminder selection) lives in `src/core/` and has 225 unit tests (`npm test`).
+- Pure logic (keyword filter, quote check, validator decision, reminder selection) lives in `src/core/` and has 229 unit tests (`npm test`).
