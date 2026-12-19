@@ -8,10 +8,10 @@ Testing takes about 5 minutes. Steps 1–3 need no setup at all.
 
 ## 1. Load the demo incident (1 minute)
 
-1. In Jira, open **Settings (gear) → Apps**. In the left sidebar under **Apps**, click **Sponge Count**.
+1. In Jira, open **Settings (gear, top right) → Marketplace apps**. In the left sidebar under **Apps**, click **Sponge Count**. The first load after install can take up to a minute while the app starts.
 2. Under **Try it with a demo incident**, pick any project and click **Load demo incident**.
 3. Click the issue link in the green message (for example `ITO-12`).
-4. On a newly created issue, Jira shows apps as buttons under the summary. Click **Sponge Count** to open the panel. It stays open on that issue from then on.
+4. Click the **Apps** icon (four squares) to the right of the issue title and choose **Sponge Count**. Some Jira layouts show it as a **Sponge Count** button under the summary instead. The panel stays open on that issue from then on.
 
 ![Admin page](img/admin.jpg)
 
