@@ -45,7 +45,7 @@ On each card in the panel:
 - **Hand off**: pick an owner and a due date. Sponge Count creates a Jira task "Undo: …", linked to the incident with *relates to* and labelled `sponge-count`. The change counts as accounted for, because now somebody owns it.
 - **Dismiss**: pick a reason, such as *Not temporary*.
 
-When the panel shows nothing open ("Nothing left inside."), the incident resolves normally.
+When the panel shows "All accounted for", the incident resolves normally.
 
 ## 4. The dashboard
 
